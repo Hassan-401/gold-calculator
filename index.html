@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>حاسبة الدهب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>حاسبة الدهب</h1>
+    <p id="price">جاري تحميل سعر الدهب...</p>
+
+    <label>العيار</label>
+    <select id="karat">
+      <option value="24">عيار 24</option>
+      <option value="21" selected>عيار 21</option>
+      <option value="18">عيار 18</option>
+    </select>
+
+    <label>عدد الجرامات</label>
+    <input type="number" id="grams" placeholder="مثال: 10">
+
+    <label>المصنعية للجرام (جنيه)</label>
+    <input type="number" id="making" placeholder="مثال: 150">
+
+    <button onclick="calculate()">احسب</button>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

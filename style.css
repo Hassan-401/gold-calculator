@@ -1,0 +1,53 @@
+body {
+  font-family: Tahoma, sans-serif;
+  background: #f5f0e1;
+  display: flex;
+  justify-content: center;
+  padding: 40px 10px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 350px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  color: #b8860b;
+  text-align: center;
+}
+
+#price {
+  text-align: center;
+  color: #555;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+}
+
+select, input, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 20px;
+  background: #b8860b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+#result {
+  margin-top: 20px;
+  line-height: 1.8;
+}
