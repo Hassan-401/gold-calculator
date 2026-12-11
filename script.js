@@ -20,7 +20,7 @@ async function loadPrice() {
 function calculate() {
   const karat = Number(document.getElementById("karat").value);
   const grams = Number(document.getElementById("grams").value);
-  const making = Number(document.getElementById("making").value);
+  const making = 115; // المصنعية للجرام ثابتة
 
   if (!price24 || !grams) {
     document.getElementById("result").innerText = "اكتب عدد الجرامات";
